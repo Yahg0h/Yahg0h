@@ -1,5 +1,3 @@
-## Olá! 😃
-
 <!--
 **Yahg0h/Yahg0h** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,15 +12,16 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-👋 Hello everyone! My name is Yahg0h. I am a college student from Brazil pursuing a degree as a technologist in Systems Analysis and Development to become a developer.
-I have an interest in back-end and coding and I'm constantly looking to improve in this area.
+## Olá! 👋
 
-🔧 Here's all the tools I know how to use! (at a beginner to intermediate level, I'm still solidifying my knowledge of them😁)
+Meu nome é Yago, sou estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor com foco em **Backend e Python**.
 
-[![Tools](https://skillicons.dev/icons?i=vscode,py,html,js,sqlite,flask,git,github)](https://skillicons.dev)
+Tenho experiência prática no desenvolvimento de **APIs REST**, trabalhando principalmente com **Python, FastAPI, MySQL, SQLAlchemy, Docker e Pytest**. Estou constantemente aprimorando meus conhecimentos e buscando transformar o que aprendo em projetos práticos.
 
-📖 Here is a list of tools that I am learning or planning to learn in the next 6 months (as of June 13, 2026):
+### 🛠️ Tecnologias
 
-[![Learning](https://skillicons.dev/icons?i=mysql,fastapi,aws)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,fastapi,mysql,redis,docker,git,github,pytest)](https://skillicons.dev)
 
-One of my dreams is that one of my creations can help someone in society solve or alleviate a problem they are facing!
+### 📌 Projetos
+
+Abaixo estão alguns dos projetos que desenvolvi para colocar meus conhecimentos em prática e explorar diferentes desafios do desenvolvimento Backend.
